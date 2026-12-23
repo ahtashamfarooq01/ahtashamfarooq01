@@ -1,4 +1,4 @@
-<img src="https://ahtasham-daily-quote.vercel.app/api/card" alt="Ahtasham Farooq, with the quote of the day" width="100%">
+<img src="https://ahtasham-daily-quote.vercel.app/api/card?v=2" alt="Ahtasham Farooq, with the quote of the day" width="100%">
 
 Full-stack developer in Bahawalpur, Pakistan. I build websites and Flutter apps for startups and businesses.
 
