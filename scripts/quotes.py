@@ -1,6 +1,6 @@
-"""The lines painted on the truck. One is shown per day, in this order.
+"""The daily quotes. One is shown per day, in this order.
 
-Add a line as ("text", "who said it"), then run: python scripts/build_art.py
+Add a line as ("text", "who said it").
 """
 
 QUOTES = [

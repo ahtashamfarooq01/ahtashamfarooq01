@@ -11,17 +11,17 @@ permissions:
 concurrency: daily-quote
 
 jobs:
-  paint:
+  update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/daily.py
-      - name: Save today's truck
+      - name: Save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md art/truck.svg
+          git add README.md
           git diff --cached --quiet && exit 0
-          git commit -m "Paint today's quote"
+          git commit -m "Update daily quote"
           git push
