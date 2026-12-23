@@ -1,4 +1,4 @@
-"""Puts today's quote in README.md. Runs every night on GitHub Actions."""
+"""Puts today's quote in README.md. Run by publish.py."""
 import datetime as dt
 import re
 import sys
