@@ -1,14 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="signature-dark.svg">
-  <img src="signature-light.svg" alt="Ahtasham Farooq">
-</picture>
+<img src="https://ahtasham-daily-quote.vercel.app/api/card" alt="Ahtasham Farooq, with the quote of the day" width="100%">
 
 Full-stack developer in Bahawalpur, Pakistan. I build websites and Flutter apps for startups and businesses.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ahtasham-daily-quote.vercel.app/api/quote?theme=dark">
-  <img src="https://ahtasham-daily-quote.vercel.app/api/quote" alt="Quote of the day">
-</picture>
 
 #### Things I've built
 
@@ -21,10 +13,10 @@ Full-stack developer in Bahawalpur, Pakistan. I build websites and Flutter apps 
 **[Strug](https://app.strug.ca/)**<br>
 <sub>Platform for services, commerce and community, where I work as a full-stack developer</sub>
 
-**NoteNest**<br>
+**[NoteNest](https://github.com/ahtashamfarooq01/notenest)**<br>
 <sub>Study-material library for students, built with React, TypeScript and Supabase</sub>
 
-**LifeLink**<br>
+**[LifeLink](https://github.com/ahtashamfarooq01/lifelink)**<br>
 <sub>Smart blood donor management system for Pakistan, my final year project in Python</sub>
 
 **[LeadReach AI](https://leadreach-ai-f6dq.vercel.app)**<br>
